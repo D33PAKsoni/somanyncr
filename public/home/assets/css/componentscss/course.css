@@ -1,0 +1,234 @@
+/*Course Page Start*/
+
+/**{*/
+/*    margin:0;*/
+/*    padding:0;*/
+/*    box-sizing:border-box;*/
+/*}*/
+/*.course_container{*/
+/*    background-color: #D9BF68;*/
+/*    text-align:center;*/
+/*    color:white;*/
+/*    padding-bottom:20px;*/
+    
+    /*margin-bottom:30px;*/
+/*}*/
+
+/*.course_img>img{*/
+/*    width:100%;*/
+/*}*/
+
+/*.course_header{*/
+/*    position: relative;*/
+/*}*/
+
+/*.course_intro{*/
+/*    position: absolute;*/
+/*    right: 10px;*/
+/*    top: 0px;*/
+/*    margin: 10px;*/
+/*    width:50%;*/
+/*    max-width:600px;*/
+/*    background-color: #871d0d44;*/
+/*    backdrop-filter: blur(10px);*/
+/*    z-index:1;*/
+/*    height:94%;*/
+/*    text-align: left;*/
+/*    padding: 10px;*/
+/*    color: white;*/
+/*    border-radius: 10px;*/
+/*}*/
+
+/*@media (max-width: 1000px) {*/
+/*    .course_intro {*/
+/*     width:100%;*/
+/*     position: static;*/
+/*     margin: 0px;*/
+/*     background-color: #D9BF68;*/
+/*     color: black;*/
+/*     }*/
+     
+/*     .course_intro a{*/
+/*         color: white;*/
+/*     }*/
+/*}*/
+
+/*.course_intro span{*/
+/*    font-size:0.7rem;*/
+/*}*/
+
+/*.course_intro a{*/
+/*    padding:1rem;*/
+/*    background-color: #871d0d;*/
+/*    transition: all 0.3s ease;*/
+/*    border-radius: 10px;*/
+/*}*/
+
+
+/*.course_intro a:hover{*/
+/*    padding:1.2rem;*/
+/*    background-color: #871d0d;*/
+/*    color:yellow;*/
+/*    transform: scale(1.2);*/
+/*}*/
+
+
+/*.mdu_logo>img{*/
+/*    width:40px;*/
+/*    height: 40px;*/
+/*}*/
+
+
+
+
+/*      .course_accordion {*/
+/*        max-width: 800px;*/
+/*        margin: 2rem auto;*/
+/*        font-family: "Segoe UI", sans-serif;*/
+/*        color: white;*/
+/*      }*/
+
+/*      .course_accordion-item {*/
+        /*background: #d1a6a0;*/
+/*        background:white;*/
+/*        border-radius: 12px;*/
+/*        margin-bottom: 1rem;*/
+/*        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);*/
+/*        transition: all 0.3s ease;*/
+/*      }*/
+
+/*      .course_accordion-header {*/
+/*        padding: 1.5rem;*/
+/*        cursor: pointer;*/
+/*        display: flex;*/
+/*        justify-content: space-between;*/
+/*        align-items: center;*/
+/*        background: #871d0d;*/
+/*        border-radius: 12px;*/
+/*        transition: background 0.3s ease;*/
+/*      }*/
+
+/*      .course_accordion-header:hover {*/
+/*        background: #460900;*/
+/*      }*/
+
+/*      .course_accordion-header h3 {*/
+/*        margin: 0;*/
+/*        font-size: 1.2rem;*/
+/*        color: white*/
+/*      }*/
+
+/*      .course_accordion-icon {*/
+/*        width: 24px;*/
+/*        height: 24px;*/
+/*        transition: transform 0.3s ease;*/
+/*      }*/
+
+/*      .course_accordion-content {*/
+/*        padding: 1rem 1.5rem;*/
+/*        max-height: 1000px;*/
+/*        overflow: hidden;*/
+/*        transition: all 0.3s ease;*/
+/*        border-radius: 0 0 12px 12px;*/
+/*      }*/
+
+/*      .course_accordion-content{*/
+/*        color: black;*/
+/*        padding: 1.5rem 0;*/
+/*      }*/
+/*       .course_text{*/
+/*           font-size:1.5rem;*/
+/*           font-weight:bolder;*/
+/*           color: red;*/
+           
+/*       }*/
+
+      /* Collapsed state */
+/*      .course_accordion-item.collapsed .course_accordion-content {*/
+/*        max-height: 0;*/
+/*        padding: 0 1.5rem;*/
+/*      }*/
+
+/*      .course_accordion-item.collapsed .course_accordion-icon {*/
+/*        transform: rotate(180deg);*/
+/*      }*/
+
+/*      .course_accordion-item.collapsed .course_accordion-header {*/
+/*        border-radius: 12px;*/
+/*      }*/
+      
+/*      .syllabus_pdf p{*/
+/*          font-weight:bold;*/
+/*          font-size:1.2rem;*/
+/*      }*/
+      
+/*      .syllabus_pdf a{*/
+/*          display:block;*/
+/*          text-decoration:none;*/
+/*          text-align:left;*/
+/*          color: blue;*/
+/*      }*/
+/*       .syllabus_pdf a:hover{*/
+/*          display:block;*/
+/*          text-decoration:none;*/
+/*          color: red;*/
+/*      }*/
+
+
+
+
+/*    .table_container {*/
+/*      max-width: 1200px;*/
+/*      margin: 0 auto;*/
+/*      padding: 20px;*/
+/*      font-family: system-ui, -apple-system, sans-serif;*/
+/*      max-height: 500px;*/
+/*      overflow: scroll;*/
+/*    }*/
+
+/*    .semester-heading {*/
+/*      background-color: #871D0D;*/
+/*      color: white;*/
+/*      padding: 10px;*/
+/*      margin: 20px 0 10px 0;*/
+/*      border-radius: 4px;*/
+/*    }*/
+
+/*    .table_container table {*/
+/*      width: 100%;*/
+/*      border-collapse: collapse;*/
+/*      margin-bottom: 20px;*/
+/*      background-color: white;*/
+/*      box-shadow: 0 1px 3px rgba(0,0,0,0.1);*/
+/*    }*/
+
+/*    .table_container th,.table_container td {*/
+/*      padding: 12px;*/
+/*      text-align: left;*/
+/*      border-bottom: 1px solid #e2e8f0;*/
+/*    }*/
+
+/*    .table_container th {*/
+/*      background-color: #f7fafc;*/
+/*      font-weight: 600;*/
+/*      color: #2d3748;*/
+/*    }*/
+
+/*    .table_container tr:hover {*/
+/*      background-color: #f8fafc;*/
+/*    }*/
+
+/*    @media (max-width: 768px) {*/
+/*      .table_container table {*/
+/*        display: block;*/
+/*        overflow-x: auto;*/
+/*        white-space: nowrap;*/
+/*      }*/
+      
+/*      .table_container th,.table_container td {*/
+/*        padding: 8px;*/
+/*      }*/
+/*    }*/
+
+
+/*Course Page Ends*/

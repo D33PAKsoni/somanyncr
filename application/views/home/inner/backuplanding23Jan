@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Somany Institute Of Technology And Management</title>
+    <link rel="icon" type="image/png" href="<?= base_url('public/home/')?>assets/images/landings/fav.png">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/aos.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/swiper.min.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>style.css">
+    <link rel="stylesheet" href="<?= base_url('public/home/')?>assets/css/landings.css">
+    <link rel="canonical" href="https://admission.somanyitmncr.com/">
+</head>
+
+<body>
+    <div class="top_header">
+        <div class="container">
+            <header class="py-3" style="padding-bottom: 0rem !important;">
+                <div class="row">
+                    <div class="col-md-4 col-9">
+                        <ul class="nav col-12 col-md-auto mb-lg-2 justify-content-md-center mb-md-0">
+                            <li>
+                                <h2 class="m-0 text-light"><strong>Welcome to Somany Institute Of Technology And Management</strong></h2>
+                               <p class="hindi_text" style="font-weight:200; font-size: 14px;" >AICTE approved courses and permanent Affiliation with M.D.University Rohtak </p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-4 col-3">
+                        <a href="<?= base_url()?>"
+                            class="d-flex align-items-center justify-content-center mb-lg-2 mb-md-0 text-dark text-decoration-none position-relative">
+                            <div class="mobile_logo d-sm-block d-md-none">
+                                <img style="" class=""
+                                    src="<?= base_url('public/home/')?>assets/images/landings/logo2.png" alt="logo">
+                            </div>
+                            <span class="logo_hanger d-none d-md-block">
+                                <!--<img src="assets/images/landings/Suraj_School_Logo_main.png" alt="logo">-->
+                                <img style="max-width:250px;" src="<?= base_url('public/home/')?>assets/images/landings/logo2.png" alt="logo">
+                            </span>
+                        </a>
+                    </div>
+                    <div class="col-md-4 text-end d-none d-md-block">
+                        <div class="top_call_block">
+                            <p class="call fw-bold text-light">Call: 095 410 69 998 </p>
+                            <p class="mail text-dark">Email: somanyitmncr@gmail.com </p>
+                        </div>
+                    </div>
+                </div>
+                 <style>
+    .social-icons {
+        position: fixed;
+        left: 0;
+        top: 24%;
+        padding: 5px 0px;
+        z-index: 99;
+        background: #fff;
+        -webkit-box-shadow: 1px 0px 7px rgb(43, 150, 250);
+        -moz-box-shadow: 1px 0px 7px rgb(43, 150, 250);
+        box-shadow: 1px 0px 7px rgb(43, 150, 250);
+    }
+
+    .social-icons ul {}
+
+    .social-icons li {
+        display: block;
+        list-style: none;
+        background: none;
+        padding: 3px 10px;
+        margin: 0;
+    }
+    </style>
+    <div class="social-icons">
+        <ul style="margin:0px 0px 0px;padding:0px 0px 0px 0px;">
+            <li><a href="https://api.whatsapp.com/send?phone=09541069998" target="_blank" rel="me"><img
+                        src="<?= base_url('public/home/') ?>assets/images/whatsapp-icon.png" alt="whatsapp" /></a></li>
+           
+        </ul>
+    </div>
+            </header>
+        </div>
+    </div>
+    <!-- Start Slider -->
+                  
+    <section class="slider-section swiper-container-2 overlay_2 kindergarten" data-aos="fade-up" data-delay="300">
+        <div class="swiper-wrapper">
+            <div class="slider-area-2 height-600 swiper-slide"
+                style="background-image: url(<?= base_url('public/home/')?>assets/images/landings/banners/Perfect-learning-environment.jpeg) ">
+                <div class="container">
+                    <!--school_name-->
+                   
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <div class="slider-content-2  p-3 p-lg-5"
+                                style="font-family: georgia; line-height: 1;border: 0px solid #fff; display: inline-block; padding: 5px 0px; border-radius: 25px;"
+                                >
+                                <p class="school_name text-light" style="border:none;">Welcome to Somany Institute Of Technology And Management</p>
+                                <!--<h6 class="display-2 text-light">Perfect Learning environment for every child </h6>
+                                <p class="text-light">
+                                    2 decade legacy in providing the quality education<br />
+                                    Every child is winner
+                                </p>-->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-area-2 height-600 swiper-slide"
+                style="background-image: url(<?= base_url('public/home/')?>assets/images/landings/banners/slider-3.jpg) ">
+                <div class="container">
+                    <div class="col-lg-8">
+                        <div class="slider-content-2  p-3 p-lg-5"
+                            style="font-family: georgia; line-height: 1;border: 0px solid #fff; display: inline-block; padding: 5px 20px; border-radius: 25px;"
+                            >
+                            <p class="school_name text-light" style="border:none;">Welcome to Somany Institute Of Technology And Management</p>
+                            <!--<h6 class="display-2 text-light">Taking education to NEXT LEVEL</h6>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="slider-area-2 height-600 swiper-slide"
+                style="background-image: url(<?= base_url('public/home/')?>assets/images/landings/banners/slider-2.jpg) ">
+                <div class="container">
+                    <div class="col-lg-8">
+                        <div class="slider-content-2 p-3 p-lg-5"
+                            style="font-family: georgia; line-height: 1;border: 0px solid #fff; display: inline-block; padding: 5px 20px; border-radius: 25px;"
+                            >
+                            <p class="school_name text-light" style="border:none;">Welcome to Somany Institute Of Technology And Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-area-2 height-600 swiper-slide"
+                style="background-image: url(<?= base_url('public/home/')?>assets/images/landings/banners/computer-lab.jpeg) ">
+                <div class="container">
+                    <div class="col-lg-7">
+                        <div class="slider-content-2 p-3 p-lg-5"
+                            style="font-family: georgia; line-height: 1;border: 0px solid #fff; display: inline-block; padding: 5px 20px; border-radius: 25px;">
+                            <p class="school_name text-light" style="border:none">Welcome to Somany Institute Of Technology And Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="slider-area-2 height-600 swiper-slide"
+                style="background-image: url(<?= base_url('public/home/')?>assets/images/landings/banners/Library-photo.jpeg) ">
+                <div class="container">
+                    <div class="col-lg-8">
+                        <div class="slider-content-2  p-3 p-lg-5"
+                            style="font-family: georgia; line-height: 1;border: 0px solid #fff; display: inline-block; padding: 5px 20px;  border-radius: 25px;">
+                            <p class="school_name text-light" style="border:none;">Welcome to Somany Institute Of Technology And Management</p>
+                            <!--<h6 class="display-2 text-light">Creating Bright Futures<br /> Through a Holistic Education
+                                System </h6>
+                            <p class="text-light">
+
+                                People who follow the news in science and engineering are often astonished the first
+                                time they see Somany college rewari.
+                            </p>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </section>
+
+    <section class="form_floating">
+        <div class="container position-relative">
+            <div class="row">
+                <div class="offset-lg-8 col-lg-4">
+                    <div class="form-section-wrap1">
+                        <h2 class="item-title mb-1 mb-lg-2 text-color-red">Enquire Now</h2>
+                        <?php if ($this->session->flashdata('success')) { ?>
+                        <div class="alert alert-success alert-dismissable contact_message"
+                            style="width: 97%; margin-left: 12px; font-size: 13px; font-weight: bold; color: #fff; background-color: #d60d03; border-color: #d60d03;">
+                            <button type="button" class="close" data-bs-dismiss="alert" aria-hidden="true"
+                                style="top: -5px; right: -30px; width: 5%; background: none; color: #fff; font-size: 20px;">×</button>
+                            <?= $this->session->flashdata('success'); ?>
+                            <a href="#" class="alert-link"></a>
+                        </div>
+                        <?php } ?>
+                        <?php if ($this->session->flashdata('error')) { ?>
+                        <div class="alert alert-error alert-dismissable contact_message"
+                            style="width: 97%; margin-left: 12px; font-size: 13px; font-weight: bold; color: #fff; background-color: #d60d03; border-color: #d60d03;">
+                            <button type="button" class="close" data-bs-dismiss="alert" aria-hidden="true"
+                                style="top: -5px; right: -30px; width: 5%; background: none; color: #fff; font-size: 20px;">×</button>
+                            <?= $this->session->flashdata('error'); ?>
+                            <a href="#" class="alert-link"></a>
+                        </div>
+                        <?php } ?>
+                        <form action="<?= base_url('enquire')?>" class="rent-form" method="post">
+                            <div class="form-grid">
+                                <div class="row">
+                                    <div class="form-group col-lg-12">
+                                        <div class="form-icon-area">
+                                            <input type="text" name="name" class="form-control" placeholder="Name"
+                                                required="">
+                                        </div>
+                                    </div>
+                                    <div class="form-group col-lg-12">
+                                        <div class="form-icon-area">
+                                            <input type="email" name="email" class="form-control" placeholder="Email"
+                                                required="">
+                                        </div>
+                                    </div>
+                                    <div class="form-group col-lg-12">
+                                        <div class="form-icon-area">
+                                            <input type="number" name="phone" class="form-control" placeholder="Phone"
+                                                required="">
+                                        </div>
+                                    </div>
+                                    <div class="form-group col-lg-12">
+                                        <div class="form-icon-area">
+                                            <select class="form-select" id="school" name="school" required="">
+                                                <option value="" selected="selected">Select Course *</option>
+                                                <option value="B.tech Electronics &amp; comm.">B.tech Electronics &amp; comm.</option>
+                                                <option value="B.Tech-Mechanical Engg.">B.Tech-Mechanical Engg.</option>
+                                                <option value="B.Tech-Computer Science Engg.">B.Tech-Computer Science Engg.</option>
+                                                <option value="B.Tech-Printing Technology">B.Tech-Printing Technology</option>
+                                                <option value="B.Voc-(Medical Lab Technology)">B.Voc-(Medical Lab Technology)</option>
+                                                <option value="B.Voc-(Agricuture)">B.Voc-(Agricuture)</option>
+                                                <option value="BBA">BBA</option>
+                                                <option value="BCA">BCA</option>
+                                                <option value="D-Pharmacy At Somany College of Pharmacy">D-Pharmacy At Somany College of Pharmacy</option>
+                                                <option value="M.Tech-Manufacturing &amp; Auto.">M.Tech-Manufacturing &amp; Auto.</option>
+                                                <option value="M.Tech Printing Technology">M.Tech Printing Technology</option>
+                                                <option value="M.Tech-Electronics &amp; Comm.">M.Tech-Electronics &amp; Comm.</option>
+                                                <option value="M.Tech-Computer Science Engg.">M.Tech-Computer Science Engg.</option>
+                                                <option value="MBA- Finance">MBA- Finance</option>
+                                                <option value="MBA-Marketing">MBA-Marketing</option>
+                                                <option value="MBA-Human Resource Manag.">MBA-Human Resource Manag.</option>
+
+                                                <option value="Short Diploma Courses">Short Diploma Courses</option>
+                                                <option value="Vocational Courses(Printing &amp; Packing)">Vocational Courses(Printing &amp; Packing)</option>
+                                                <option value="VOCATIONAL COURSES(Refrigeration &amp; Air
+                                                    Conditioning)">VOCATIONAL COURSES(Refrigeration &amp; Air
+                                                    Conditioning)
+                                                </option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="form-group col-lg-12">
+                                        <div class="form-icon-area">
+                                            <input type="text" id="class" name="class" class="form-control" placeholder="Passout"
+                                                required="">
+                                        </div>
+                                    </div>
+                                    <!-- <div class="form-group col-lg-12">
+                                        <div class="form-icon-area">
+                                            <select class="form-select" id="class" name="class" required="">
+                                                <option value="Price">Pass Out</option>
+                                                <option value="Nursery">Nursery</option>
+                                                <option value="LKG">LKG</option>
+                                                <option value="UKG">UKG</option>
+                                                <option value="I">I</option>
+                                                <option value="II">II</option>
+                                                <option value="III">III</option>
+                                                <option value="IV">IV</option>
+                                                <option value="V">V</option>
+                                                <option value="VI">VI</option>
+                                                <option value="VII">VII</option>
+                                                <option value="VIII">VIII</option>
+                                                <option value="IX">IX</option>
+                                                <option value="X">X</option>
+                                                <option value="XI">XI</option>
+                                                <option value="XII">XII</option>
+                                            </select>
+                                        </div>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="form-group col-lg-12">
+                                    <textarea class="form-control" name="message" placeholder="Comments"
+                                        style="height:50px;" required=""></textarea>
+                                </div>
+
+                                <div class="form-group col-lg-8" style="margin-top: 15px;">
+                                    <script src="https://www.google.com/recaptcha/api.js"></script>
+
+                                    <div class="g-recaptcha" data-sitekey="6LeRMxAqAAAAADHq5a1fC5fgZ5RHqB-H5CRXGhW3">
+                                    </div>
+                                </div>
+
+                                <div class="form-group-button col-lg-12">
+
+                                    <button type="submit" class="btn btn-sm button_two w-100 mt-3">Submit</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Slider -->
+    <!-- Start Services -->
+    <!-- End Services -->
+    <!-- Start Two Columns Posts -->
+    <section class="two-column-section bg_red_pattern section-pt">
+        <div class="two-columns-area">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-3d-5" data-aos="fade-up" data-delay="300">
+                        <div class="half-column-image">
+                            <img src="<?= base_url('public/home/')?>assets/images/cultural-event.jpeg"
+                                alt="post image" class="img-fluid w-100 rounded border">
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-delay="500">
+                        <div class="half-column-content text-white">
+                            <h2 class="sub-title text-white mb-4">Welcome To Somany Institute Of Technology And Management</h2>
+                            <p>
+                                Somany Institute Of Technology And Management was established under the aegis of
+                                Swatantrata Senani R.D. Somany Shikshan Sansthan which is an embodiment of the vision
+                                and inspiration of Swatantrata Senani Sh. R.D. Somany. He was a veteran freedom fighter
+                                and an educationist. Somany Sansthan is working in the interest of Education, Social
+                                Upliftment & National Interest since 1945, even before independence.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-2 g-lg-3 countdown-wrapper translate_50 mb-lg-5 pb-4" data-aos="fade-up"
+                    data-delay="400">
+                    <div class="col-6 col-md-3 col-sm-6 mb-xs-4 mb-0 pb-0">
+                        <div class="single-countdown-5">
+                            <span class="counter">50</span>
+                            <p>Teachers</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-sm-6 mb-xs-4 mb-0 pb-0">
+                        <div class="single-countdown-5">
+                            <span class="counter">800</span>
+                            <p>Students</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-sm-6 mb-xs-4 mb-0 pb-0">
+                        <div class="single-countdown-5">
+                            <span class="counter">15</span>
+                            <p>Courses</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-sm-6 mb-xs-4 mb-0 pb-0">
+                        <div class="single-countdown-5">
+                            <span class="counter">50</span>
+                            <p>National Awards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="my-3 my-lg-5 py-3 py-lg-5">
+        <div class="why_choose_us mt-3 mt-lg-4">
+            <div class="container">
+                <div class="row" data-aos="fade-up" data-delay="300">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="section-title-2 text-center mb-lg-4">
+                            <h2 class="text-color-red">Why choose Us?</h2>
+                            <span>BEYOND THE CLASSROOM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-4" data-aos="fade-right" data-delay="500">
+                        <div class="box_1 text-center text-sm-right px-lg-5 p-3">
+                            <div class="mb-2 box_icon">
+                                <i class="fa fa-graduation-cap"></i>
+                            </div>
+                            <h4 class="sub-info"><a target="_blank" href="">Co-curricular
+                                    Activities</a></h4>
+                            <p class="display-30 mb-0">An extra curricular activity or extra academic activity is an
+                                activity, performed by students to improve overall personality.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4" data-aos="fade-left" data-delay="500">
+                        <div class="box_1 text-center text-sm-right px-lg-5 p-3">
+                            <div class="mb-2 box_icon">
+                                <i class="fa fa-futbol"></i>
+                            </div>
+                            <h4 class="sub-info">Sports</h4>
+                            <p class="display-30 mb-0">At Somany Sansthan, we create leaders for tomorrow in every
+                                field, We have
+                                indoor as well as outdoor sports facility for our students.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-lg-4 align-items-center justify-contents-center d-flex" data-aos="fade-right"
+                        data-delay="500">
+                        <div class="box_1 text-center text-sm-right px-lg-5 p-3">
+                            <div class="mb-2 box_icon">
+                                <i class="fa fa-bus"></i>
+                            </div>
+                            <h4 class="sub-info">Excellent Placements</h4>
+                            <p class="display-30 mb-0">Our students secure top jobs in top companies, thanks to our dedicated placement cell.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 d-none d-lg-block">
+                        <div class="why-choose-center-image">
+                            <img src="<?= base_url('public/home/')?>assets/images/landings/photo-3.jpg" alt="..."
+                                class="rounded-circle img-fluid" style="border: 2px solid #d60d03;padding: 10px;">
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 align-items-center justify-contents-center d-flex" data-aos="fade-left"
+                        data-delay="500">
+                        <div class="box_1 text-center text-sm-right px-lg-5 p-3">
+                            <div class="mb-2 box_icon">
+                                <i class="fa fa-music"></i>
+                            </div>
+                            <h4 class="sub-info">M.O.U. With Leading Companies</h4>
+                            <p class="display-30 mb-0">Exclusive internships and hands-on training through partnerships with industry leaders.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-4 align-items-center justify-contents-center d-flex" data-aos="fade-up"
+                        data-delay="500">
+                        <div class="box_1 text-center text-sm-right px-lg-5 p-3">
+                            <div class="mb-2 box_icon">
+                                <i class="fa fa-desktop"></i>
+                            </div>
+                            <h4 class="sub-info">Smart Class Room</h4>
+                            <p class="display-30 mb-0">A complete learning solution with 2D & 3D audio- video lessons
+                                covering all subjects.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 align-items-center justify-contents-center d-flex" data-aos="fade-up"
+                        data-delay="500">
+                        <div class="box_1 text-center text-sm-right px-lg-5 p-3">
+                            <div class="mb-2 box_icon">
+                                <i class="fa fa-flask"></i>
+                            </div>
+                            <h4 class="sub-info">Well Equipped Lab</h4>
+                            <p class="display-30 mb-0">We have well equipped labs like Computer Lab, Physics Lab,
+                                Chemistry Lab, Biology Lab, Maths Lab, Robotics Lab, Language Lab etc.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="my-3 my-lg-5 py-3 py-lg-5 bg_yellow_pattern">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="section-title-2 text-center mb-lg-4">
+                        <h2 class="text-color-red">Our Course</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-2 grid_box justify-content-center">
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="100">
+                    <figure class="effect-winston rounded">
+                        <img class="rounded" src="<?= base_url('public/home/')?>assets/images/landings/course.jpg"
+                            alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/electronics-comm">B.tech Electronics
+                                    &amp; comm. <span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolmahendergarh/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/SMahendragarh"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank"
+                                    href="https://www.linkedin.com/in/suraj-school-mahendragarh-840b1622a/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/surajschoolmgh/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UCcQ-ZCOgHcwCMptTycaSwdw"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="200">
+                    <figure class="effect-winston rounded">
+                        <img class="rounded" src="<?= base_url('public/home/')?>assets/images/landings/course.jpg"
+                            alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/mechanical-engg">B.Tech-Mechanical
+                                    Engg.<span></span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolsector56ggn/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/school_suraj"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/in/suraj-school-gurugram/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/surajschool56ggn/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UCcQ-ZCOgHcwCMptTycaSwdw"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="300">
+                    <figure class="effect-winston rounded">
+                        <img src="<?= base_url('public/home/')?>assets/images/landings/course.jpg" alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/computer-science-engg">B.Tech-Computer Science Engg.
+                                    <span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolbawal/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/BawalSchool"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/in/suraj-school-bawal-57aa6022a/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/surajschoolbawal/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UCA0tBvSro3OZN56b0o_5kYQ"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="400">
+                    <figure class="effect-winston rounded">
+                        <img src="<?= base_url('public/home/')?>assets/images/landings/course.jpg" alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/printing-technology">B.Tech-Printing Technology
+                                    <span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolpataudi/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/surajschoolpat1"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/in/suraj-school-pataudi-283b1922a/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/surajschoolpataudi/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UCIUZOwah9BQtz994by1L8RA"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="500">
+                    <figure class="effect-winston rounded">
+                        <img src="<?= base_url('public/home/')?>assets/images/landings/course.jpg" alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/bvoc-medical-lab-technology">B.VoC (Medical Lab Technology and Robotics & Automation)<span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajkosli/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/KosliSuraj"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/in/suraj-school-kosli-382b1722a/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/surajschoolkosli/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UCLZacsm1e6uZc6PMcZg2D1g"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="600">
+                    <figure class="effect-winston rounded">
+                        <img src="<?= base_url('public/home/')?>assets/images/landings/course.jpg" alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/electronics-&-comm.">M.Tech-Electronics & Comm. <span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolsector75ggn/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/surajschool75"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/company/suraj-school-sec-75/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/surajschool75ggn/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UC5c7wW2nuAls7JpMxs5mCqg"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="700">
+                    <figure class="effect-winston rounded">
+                        <img src="<?= base_url('public/home/')?>assets/images/landings/course.jpg" alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/bba">MBA / BBA / BCA <span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolbhiwadi/"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/BhiwadiSuraj"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/in/suraj-school-bhiwadi-33573322b/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/bhiwadisurajschool/"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a target="_blank" href="https://www.youtube.com/channel/UCKgX_HCqZeys7-gaA-Mq4fw"><i
+                                        class="fab fa-youtube"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-delay="800">
+                    <figure class="effect-winston rounded">
+                        <img src="<?= base_url('public/home/')?>assets/images/landings/course.jpg" alt="">
+                        <figcaption>
+                            <h5><a target="_blank" href="https://somanyitmncr.com/page/d-pharmacy-at-somany-college-of-pharmacy"> Somany College of Pharmacy D.Pharma <span>
+                                    </span></a></h5>
+                            <!-- <p>
+                                <a target="_blank" href="https://www.facebook.com/surajschoolrewari"><i
+                                        class="fab fa-facebook"></i></a>
+                                <a target="_blank" href="https://twitter.com/school_rewari"><i
+                                        class="fab fa-twitter"></i></a>
+                                <a target="_blank" href="https://www.linkedin.com/in/suraj-school-rewari-b87b1a22a/"><i
+                                        class="fab fa-linkedin"></i></a>
+                                <a target="_blank" href="https://www.instagram.com/suraj_schoolrewari/"><i
+                                        class="fab fa-instagram"></i></a>
+                            </p> -->
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="our_features my-3 my-lg-5 py-lg-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="section-title-2 text-center mb-lg-4">
+                        <h2 class="text-color-red">Our Features</h2>
+                        <span>Somany Institute Of Technology And Management is the buzz name of Somany Institute Of Technology And Management. The Institute was
+                            very well established in 2000 with a clear vision of providing quality technical education
+                            for higher studies. Today, the institute is known for imparting excellent technical &
+                            professional education in the field of Engineering & Management. Somany Institute Of Technology And Management is nestled in serene
+                            and pollution free environment, which is away from the din and bustle of city life. It
+                            provides ideal environment for studying as well as for personal grooming. </span>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="row g-3 mb-3">
+            <style>
+            .bg-color-2 {
+                   background-color: #82cbe5 !important;
+                }
+                .bg-color-2 .text-light{
+                color:rgb(135 29 13) !important;;
+                }
+            </style>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="500">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/painting.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">State of Art Infra</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="600">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/public-transport.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">AC/Non AC Transport</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="700">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/hotel.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Residential Hostel</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="800">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/books.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Central Library</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="900">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/meditation.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Yoga/Happiness Time</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/student.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Experienced Faculty</a><br>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="row g-3 mb-3">
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="500">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/virtual-reality.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Virtual Reality </a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="600">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/cctv.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">CCTV Surveillance</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="700">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/coach.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">AICTE Approved Courses</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="800">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/music.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">M.D.University Rohtak(NAAC A+ Accredited)</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="900">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/playground.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light"> Sports Playgrounds</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/teacher.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Smart Classrooms</a><br>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+            <div class="row g-3 mb-3">
+                
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="500">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/laboratory-equipment.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light"> Equipped Laboratory</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="600">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/soccer.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Sports Classes</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/list.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Results</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/facility.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Basic Facilities</a><br>
+                        </h3>
+                    </div>
+                </div>
+                 <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="800">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/student-online.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Online Study Content</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="800">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/android-character.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">App Dwnload</a><br>
+                        </h3>
+                    </div>
+                </div>
+                
+                
+                <!--<div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="900">-->
+                <!--    <div class="feature-box bg-color-2">-->
+                <!--        <h3 class="" align="center">-->
+                <!--            <span> <img-->
+                <!--                    src="<?= base_url('public/home/')?>assets/images/landings/icons/karate-high-kick.png"></span><br>-->
+                <!--            <a href="javascript:void(0);" class="text-light">Self Defense </a><br>-->
+                <!--        </h3>-->
+                <!--    </div>-->
+                <!--</div>-->
+                
+            </div>
+
+
+
+
+
+
+
+
+            <div class="row g-3 mb-3">
+                <!--<div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="500">-->
+                <!--    <div class="feature-box bg_dark_red">-->
+                <!--        <h3 class="" align="center">-->
+                <!--            <span> <img-->
+                <!--                    src="<?= base_url('public/home/')?>assets/images/landings/icons/online-class.png"></span><br>-->
+                <!--            <a href="javascript:void(0);" class="text-light">Online Classes</a><br>-->
+                <!--        </h3>-->
+                <!--    </div>-->
+                <!--</div>-->
+                <!--<div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="600">-->
+                <!--    <div class="feature-box bg-color-2">-->
+                <!--        <h3 class="" align="center">-->
+                <!--            <span> <img-->
+                <!--                    src="<?= base_url('public/home/')?>assets/images/landings/icons/videoconference.png"></span><br>-->
+                <!--            <a href="javascript:void(0);" class="text-light">Online PTM</a><br>-->
+                <!--        </h3>-->
+                <!--    </div>-->
+                <!--</div>-->
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="700">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/feedback.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" target="_blank" class="text-light">Publication</a><br>
+                        </h3>
+                    </div>
+                </div>
+               <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="700">
+                    <div class="feature-box bg-color-2">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/reward.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Strong Alumni Network</a><br>
+                        </h3>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-6" data-aos="fade-up" data-aos-duration="900">
+                    <div class="feature-box bg_dark_red">
+                        <h3 class="" align="center">
+                            <span> <img
+                                    src="<?= base_url('public/home/')?>assets/images/landings/icons/human-rights.png"></span><br>
+                            <a href="https://somanyitmncr.com/" target="_blank" class="text-light">Activities</a><br>
+                        </h3>
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured-section-3 section-ptb bg_dark_1" data-aos="fade-up" data-delay="300">
+        <div class="featured-area show_navigation_2">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 col-12" data-aos="fade-up" data-delay="400">
+                        <div class="section-title-2">
+                            <h2 class="text-color-1">Videos</h2>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="owl-carousel our_videos">
+                            
+                            <div  data-aos="fade-up" data-aos-duration="500">
+                                <a  href="https://youtu.be/FSsWqivMGhs?si=eRSfmMQNkba93B28" target='_blank'>
+                                    <img src="<?= base_url('public/home/')?>assets/images/landings/img_video.png"><i
+                                        class="fa fa-play" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                            
+                            
+                            
+                            <div class="item_video" data-aos="fade-up" data-aos-duration="500">
+                                <a class="popup-youtube" href="https://www.youtube.com/watch?v=qwS8OD7uxqs">
+                                    <img src="<?= base_url('public/home/')?>assets/images/landings/qwS8OD7uxqssd.jpg"><i
+                                        class="fa fa-play" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                            <div class="item_video" data-aos="fade-up" data-aos-duration="600">
+                                <a class="popup-youtube" href="https://www.youtube.com/watch?v=yKvHHPZeM9c">
+                                    <img src="<?= base_url('public/home/')?>assets/images/landings/yKvHHPZeM9chq.jpg"><i
+                                        class="fa fa-play" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                            <div class="item_video" data-aos="fade-up" data-aos-duration="700">
+                                <a class="popup-youtube" href="https://www.youtube.com/watch?v=yKvHHPZeM9c">
+                                    <img src="<?= base_url('public/home/')?>assets/images/landings/yKvHHPZeM9chq.jpg"><i
+                                        class="fa fa-play" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                            <!-- <div class="item_video" data-aos="fade-up" data-aos-duration="800">
+                                <a class="popup-youtube" href="https://www.youtube.com/watch?v=YsUASafPa6c">
+                                    <img src="https://img.youtube.com/vi/YsUASafPa6c/hqdefault.jpg"><i
+                                        class="fa fa-play" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                            <div class="item_video" data-aos="fade-up" data-aos-duration="900">
+                                <a class="popup-youtube" href="https://www.youtube.com/watch?v=ghxSN28hyJU">
+                                    <img src="https://img.youtube.com/vi/ghxSN28hyJU/hqdefault.jpg"><i
+                                        class="fa fa-play" aria-hidden="true"></i>
+                                </a>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="bg_dark_yellow_1 about_suraj py-3 py-lg-5">
+        <div class="container my-3 my-lg-5">
+            <div class="row" data-aos="fade-up" data-aos-duration="500">
+                <div class="col-lg-8 mx-auto">
+                    <div class="section-title-2 text-center mb-4">
+                        <h2 class="text-light">About Somany Institute Of Technology And Management</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-stretch clearfix" data-aos="fade-up" data-aos-duration="600">
+                <div class="col-lg-4 col-md-4 col-padding"><img class="img-fluid"
+                        src="<?= base_url('public/home/')?>assets/images/landings/campus.png"
+                        alt="Suraj Campus Buildings"></div>
+                <div class="col-lg-8 col-md-8 col-padding">
+                    <div>
+                        <div class="heading-block">
+                            <span class="before-heading">A Great Beginning.</span>
+                            <h3>Somany Institute Of Technology And Management</h3>
+                        </div>
+                        <div class="row clearfix">
+                            <div class="col-lg-6">
+                                <p>
+                                    The Perfect Launchpad. Which is what Somany Institute Of Technology And Management is all about. We are not one
+                                    Institute, but many. Each, a starting block to mould ideas. Build personalities.
+                                    Chisel
+                                    talent.And give your child the one thing he or she needs to become great at.
+                                    The Perfect Start
+                                </p>
+                                <p>The Institute is also well-equipped with labs for enhancing practical knowledge and
+                                    analytical skills of the students in the subjects of Science, Mathematics and
+                                    Computers.</p>
+                            </div>
+
+                            <div class="col-lg-6">
+
+                                <ul class="progressbar_box">
+                                    <li>
+                                        <span class="title">OUR EDUCATION</span>
+                                        <div id="demo-bar" class="barfiller">
+                                            <div class="tipWrap">
+                                                <span class="tip"></span>
+                                            </div>
+                                            <span class="fill" data-percentage="100"></span>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <span class="title">OUR RESULTS</span>
+                                        <div id="demo-bar2" class="barfiller">
+                                            <div class="tipWrap">
+                                                <span class="tip"></span>
+                                            </div>
+                                            <span class="fill" data-percentage="100"></span>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <span class="title">OUR ACHIEVEMENTS</span>
+                                        <div id="demo-bar3" class="barfiller">
+                                            <div class="tipWrap">
+                                                <span class="tip"></span>
+                                            </div>
+                                            <span class="fill" data-percentage="100"></span>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <span class="title">OUR FACILITY</span>
+                                        <div id="demo-bar4" class="barfiller">
+                                            <div class="tipWrap">
+                                                <span class="tip"></span>
+                                            </div>
+                                            <span class="fill" data-percentage="100"></span>
+                                        </div>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg_yellow_light_pattern py-3 py-lg-5">
+        <div class="container my-3 my-lg-5">
+            <!--<img class="img-fluid" src="<?= base_url('public/home/')?>assets/images/landings/suraj-g20-75.png" alt="">-->
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer data-aos="fade-up" class="aos-init aos-animate">
+        <div class="footer-area bg_dark_red">
+            <div class="footer-top section-ptb">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 mb-xs-5">
+                            <div class="single_widget">
+                                <div class="address-widget">
+                                    <div class="footer-logo">
+                                        <a href="javascript:void(0);"><img style="max-width: 150px;"
+                                                src="<?= base_url('public/home/')?>assets/images/landings/logo4.png"
+                                                alt="" class="img-fluid"></a>
+                                    </div>
+                                    <p>Somany Institute Of Technology And Management is one of the bestinstitute in northen India. Somany Institute Of Technology And Management is Providing Best Engineering & Management Education in the region with excellent placement record since, 2000.
+                                        </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6 mb-3d-5">
+                            <div class="single_widget">
+                                <h3>Useful Links</h3>
+                                <div class="row widget-list">
+                                    <div class="col-lg-6">
+                                        <ul>
+                                            <li><a
+                                                    href="javacript:void(0);">electronics-comm</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);g">mechanical-engg</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">computer-science-engg</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">printing-technology</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">B.VoC-medical-lab-technology</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">B.VoC in Robotics & Automation</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul>
+
+                                            <li><a
+                                                    href="javacript:void(0);">M.Tech</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">MBA</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">BBA</a>
+                                            </li>
+                                            <li><a
+                                                    href="javacript:void(0);">BCA</a>
+                                            </li>
+                                            <li><a href="javacript:void(0);">D-Pharma</a>
+                                            </li>
+                                            <!--<li><a href="https://somanyitmncr.com/page/bca">bca</a>-->
+                                            <!--</li>-->
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="single_widget">
+                                <h3>Contact</h3>
+                                <div class="address-widget">
+                                    <span>Landline: <a style="color:#ffffff;" href=" tel:01274261239">01274261239</a>
+                                    </span><br />
+                                    <span>Whatsapp : <a style="color:#ffffff;"
+                                            href="https://api.whatsapp.com/send?phone=9541069998&text=Hello">09541069998</a>
+                                    </span><br />
+                                    <span>Email : <a style="color:#ffffff;"
+                                            href="mailto:somanyitmncr@gmail.com">somanyitmncr@gmail.com</a>
+                                    </span>
+                                    
+                                     <span>Address : 
+
+
+Delhi - Jaipur Highway NH - 48,
+500 Mtr, Rewari City - 123401 ( Haryana ) India
+<br>Tele Fax : 01274-261239, <br>Mobile No : 9541069998, 9034717734,
+
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           <style>
+                .copyright-text ul li a:hover {
+                 color: #ff5202;
+                }
+            </style>
+            <div class="footer-bottom-wrapper border-top py-3">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="footer-bottom">
+                                 <div class="copyright-text">
+                                    <p>Somany Institute Of Technology And Management 2024. All Rights Reserved.</p>
+                                </div>
+                                <div class="copyright-text">
+                                    <ul>
+                                        <li style="display:inline-block; margin-right:10px;"><a href="<?=base_url('privacy_policy')?>">Privacy Policy   </a></li>
+                                        <li style="display:inline-block;"><a href="<?=base_url('terms_conditions')?>">  Terms & Conditions</a></li>
+                                    </ul>
+                                </div>
+                                <div class="social-accounts">
+                                    <ul>
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+
+    <div class="scroll-top option-2">
+        <div class="scroll-icon">
+            <i class="fa fa-angle-up"></i>
+        </div>
+    </div>
+
+
+
+
+    <script src="<?= base_url('public/home/')?>assets/js/jquery-3.4.0.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/popper.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.easing.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/bootstrap.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/aos.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/owl.carousel.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/swiper.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.fancybox.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.waypoints.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.counterup.min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.matchHeight-min.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/bootnavbar.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/main.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.magnific-popup.js"></script>
+    <script src="<?= base_url('public/home/')?>assets/js/jquery.barfiller.js"></script>
+
+    <script>
+    $('.our_videos').owlCarousel({
+        autoplay: true,
+        navText: ['<i class="fas fa-angle-left"></i>', '<i class="fas fa-angle-right"></i>'],
+        autoplayTimeout: 5000,
+        autoplayHoverPause: true,
+        loop: true,
+        margin: 50,
+        responsiveClass: true,
+        nav: true,
+        loop: true,
+        stagePadding: 0,
+        responsive: {
+            0: {
+                items: 1
+            },
+            568: {
+                items: 2
+            },
+            600: {
+                items: 3
+            },
+            1000: {
+                items: 2
+            }
+        }
+    })
+    $(document).ready(function() {
+        $('.popup-youtube').magnificPopup({
+            disableOn: 320,
+            type: 'iframe',
+            mainClass: 'mfp-fade',
+            removalDelay: 160,
+            preloader: false,
+            fixedContentPos: true
+        });
+    });
+    $('.item_video').magnificPopup({
+        delegate: 'a',
+    });
+
+
+    $(function() {
+        $('[data-bs-toggle="tooltip"]').tooltip({
+            trigger: 'manual'
+        }).tooltip('show');
+    });
+
+    // $( window ).scroll(function() {
+    // if($( window ).scrollTop() > 10){  // scroll down abit and get the action
+    $(".progress-bar").each(function() {
+        each_bar_width = $(this).attr('aria-valuenow');
+        $(this).width(each_bar_width + '%');
+    });
+
+    //  }
+    // });
+
+    $(document).ready(function() {
+        $('#demo-bar').barfiller({
+            barColor: '#2E5C5C'
+        });
+        $('#demo-bar2').barfiller({
+            barColor: '#800000'
+        });
+        $('#demo-bar3').barfiller({
+            barColor: '#800080'
+        });
+        $('#demo-bar4').barfiller({
+            barColor: '#400080'
+        });
+        $('#demo-bar5').barfiller({
+            barColor: '#004040'
+        });
+    });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,12 @@
+[03-Jul-2024 19:28:10 Asia/Kolkata] PHP Fatal error:  Call to undefined function mail_message() in /home/somanyitmncr/admission.somanyitmncr.com/application/controllers/Web.php on line 209
+[24-Jan-2025 06:31:50 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "APPPATH" in /home2/somanblc/public_html/index.php:132
+Stack trace:
+#0 {main}
+  thrown in /home2/somanblc/public_html/index.php on line 132
+[15-Feb-2025 13:57:05 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394
+[15-Feb-2025 13:57:06 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394
+[15-Feb-2025 13:57:10 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394
+[15-Feb-2025 13:57:10 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394
+[15-Feb-2025 13:57:14 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394
+[15-Feb-2025 13:57:14 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394
+[15-Feb-2025 13:57:24 Asia/Kolkata] PHP Fatal error:  Cannot redeclare Web::admission() in /home2/somanblc/public_html/application/controllers/Web.php on line 394

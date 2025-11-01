@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <!-- About Section -->
+    <url>
+        <loc>https://somanyncr.in/about</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/vision</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/board</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/message</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/approvals</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/honored</loc>
+    </url>
+
+    <!-- Admission Section -->
+    <url>
+        <loc>https://somanyncr.in/admission</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/brochure</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/scholarship</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/feedback</loc>
+    </url>
+
+    <!-- Campus Section -->
+    <url>
+        <loc>https://somanyncr.in/#facilities</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/studentlife</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/hostel</loc>
+    </url>
+
+    <!-- Gallery Section -->
+    <url>
+        <loc>https://somanyncr.in/gallery/events</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/awards</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/activities</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/sports</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/lab</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/seminar</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/classroom</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/gallery/videos</loc>
+    </url>
+
+    <!-- Courses Section -->
+    <url>
+        <loc>https://somanyncr.in/course/bcse</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/bme</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/bece</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/bpt</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/bba</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/bca</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/bmlt</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/course/robotics</loc>
+    </url>
+
+    <!-- Career Section -->
+    <url>
+        <loc>https://somanyncr.in/placement</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/placement#partners</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/workshops</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/visits</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/industyprogram</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/career</loc>
+    </url>
+
+    <!-- Student Portal -->
+    <url>
+        <loc>https://somanyncr.in/grievance</loc>
+    </url>
+    <!--<url>-->
+    <!--    <loc>https://somanyncr.in/grievance/track</loc>-->
+    <!--</url>-->
+
+    <!-- Contact Section -->
+    <url>
+        <loc>https://somanyncr.in/contact</loc>
+    </url>
+    <url>
+        <loc>https://somanyncr.in/contact#location</loc>
+    </url>
+</urlset>

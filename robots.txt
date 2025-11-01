@@ -1,0 +1,15 @@
+# Allow all crawlers complete access
+User-agent: *
+Disallow: /admin/
+Disallow: /system/
+Disallow: /application/
+Disallow: /cache/
+Disallow: /cgi-bin/
+Disallow: /private/
+
+# Allow access to important assets
+Allow: /assets/
+Allow: /uploads/
+
+# Sitemap location
+Sitemap: https://somanyncr.in/sitemap.xml
